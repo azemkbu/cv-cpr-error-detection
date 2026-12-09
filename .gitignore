@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.idea/
+
+# Never commit course data, videos, predictions, or model weights
+*.pt
+*.pth
+*.mp4
+*.jpg
+*.jpeg
+*.png
+*.npz
+*.npy
+*.csv
+*.pkl
+*.zip
+cache/
+runs/
+results/
+predictions/
+SEA-RAFT/
+.cache/
+.venv*/
