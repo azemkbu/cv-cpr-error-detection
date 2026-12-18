@@ -1,4 +1,4 @@
-# CS541 Fall 2026 — CPR Error Detection Challenge
+# CPR Error Detection Challenge
 
 ## Overview
 
